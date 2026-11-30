@@ -7,17 +7,17 @@
     "pool": "kitti-object2d-50",
     "evaluation_unit": "annotation",
     "baseline": {
-      "name": "Chỉ đổi tên lớp (DontCare giữ nguyên, bbox giữ nguyên, ignore=false)",
+      "name": "Chỉ đổi tên lớp, giữ tọa độ và ignore=false",
       "seed": null
     },
     "proposed": {
-      "name": "Ánh xạ 2 lớp đích + xử lý DontCare/box<15px/ clip viền",
+      "name": "Ánh xạ lớp đích, xử lý DontCare và box dưới 15px với ignore=true",
       "seed": null
     },
-    "split_rule": "18 ảnh tiêu biểu trích từ 50 ảnh KITTI; cùng một danh sách annotation_id được dùng cho baseline, proposed và expected. pool/dev/test là nhãn vai trò phân tích, không tách nhãn đầu vào giữa hai cách.",
-    "verification_rule": "Chốt expected trước khi chạy (mapping.csv + quy tắc Đề E): so sánh status, target_class, ignore và xyxy với tolerance_px=0; chỉ các annotation có case_tag mới bắt buộc có dòng expected, nhưng script xuất expected cho mọi ID.",
+    "split_rule": "18 ảnh trích từ 50 ảnh KITTI; baseline, proposed và expected dùng chung danh sách annotation_id. Nhãn role (pool/dev/test/excluded) dùng để quản lý mẫu, không tách nhãn đầu vào giữa hai cách.",
+    "verification_rule": "Chốt expected theo quy tắc v1 trước khi chạy; đối chiếu status, target_class, ignore và tọa độ xyxy với tolerance_px=0.",
     "tolerance_px": 0,
-    "target_guideline": "Quy tắc nhãn đích v1: 2 lớp chính vehicle/person; cyclist giữ lớp riêng; DontCare và box có chiều <15px chuyển review + ignore=true; Misc/Tram blocked. Xem evidence/mapping.csv.",
+    "target_guideline": "Quy tắc nhãn đích v1: lớp chính vehicle (Car, Van, Truck) và person (Pedestrian), giữ riêng cyclist (Cyclist); DontCare và box có cạnh dưới 15px đặt ignore=true; Misc và Tram đặt blocked. Xem evidence/mapping.csv.",
     "box_coordinates": "xyxy_pixel"
   }
 }
