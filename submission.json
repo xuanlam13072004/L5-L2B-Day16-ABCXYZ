@@ -1,23 +1,23 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "L5-L2B-ABCXYZ",
   "track": "E",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "kitti-object2d-50",
     "evaluation_unit": "annotation",
     "baseline": {
-      "name": "",
+      "name": "Chỉ đổi tên lớp (DontCare giữ nguyên, bbox giữ nguyên, ignore=false)",
       "seed": null
     },
     "proposed": {
-      "name": "",
+      "name": "Ánh xạ 2 lớp đích + xử lý DontCare/box<15px/ clip viền",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
+    "split_rule": "18 ảnh tiêu biểu trích từ 50 ảnh KITTI; cùng một danh sách annotation_id được dùng cho baseline, proposed và expected. pool/dev/test là nhãn vai trò phân tích, không tách nhãn đầu vào giữa hai cách.",
+    "verification_rule": "Chốt expected trước khi chạy (mapping.csv + quy tắc Đề E): so sánh status, target_class, ignore và xyxy với tolerance_px=0; chỉ các annotation có case_tag mới bắt buộc có dòng expected, nhưng script xuất expected cho mọi ID.",
     "tolerance_px": 0,
-    "target_guideline": "",
+    "target_guideline": "Quy tắc nhãn đích v1: 2 lớp chính vehicle/person; cyclist giữ lớp riêng; DontCare và box có chiều <15px chuyển review + ignore=true; Misc/Tram blocked. Xem evidence/mapping.csv.",
     "box_coordinates": "xyxy_pixel"
   }
 }

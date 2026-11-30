@@ -1,0 +1,54 @@
+{
+  "method_comparison": {
+    "baseline": {
+      "total_annotations": 123,
+      "passed": 91,
+      "failed": 32,
+      "pass_rate": 0.7398,
+      "converted": 121,
+      "review": 0,
+      "blocked": 2,
+      "ignored": 0,
+      "edge_cases": 122,
+      "edge_case_pass_rate": 0.7377
+    },
+    "proposed": {
+      "total_annotations": 123,
+      "passed": 123,
+      "failed": 0,
+      "pass_rate": 1.0,
+      "converted": 93,
+      "review": 28,
+      "blocked": 2,
+      "ignored": 32,
+      "edge_cases": 122,
+      "edge_case_pass_rate": 1.0
+    }
+  },
+  "input": {
+    "images": 18,
+    "annotations": 123,
+    "classes": {
+      "Car": 52,
+      "Van": 7,
+      "DontCare": 28,
+      "Pedestrian": 28,
+      "Truck": 3,
+      "Cyclist": 3,
+      "Tram": 1,
+      "Misc": 1
+    },
+    "invalid_order_source_boxes": 0,
+    "clipped_boxes": 0,
+    "sub_15px_boxes": 13,
+    "dontcare_regions": 28
+  },
+  "case_tags": {
+    "box_sat_mep": 24,
+    "vung_bo_qua": 97,
+    "": 1,
+    "normal": 1
+  },
+  "unit": "annotation",
+  "tolerance_px": 0
+}

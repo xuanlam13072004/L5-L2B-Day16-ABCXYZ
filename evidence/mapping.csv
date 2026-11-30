@@ -1,1 +1,9 @@
 source_class,target_class,action,rule,version
+Car,vehicle,converted,Giữ nguyên bbox xyxy pixel; lớp đích vehicle (KITTI Car bao gồm xe con),v1
+Van,vehicle,converted,Ánh xạ xe tải nhẹ sang vehicle; giữ nguyên bbox,v1
+Truck,vehicle,converted,Ánh xạ xe tải sang vehicle; giữ nguyên bbox,v1
+Pedestrian,person,converted,Giữ nguyên bbox xyxy pixel; lớp đích person,v1
+Cyclist,cyclist,converted,Giữ người đi xe đạp thành lớp riêng; không gộp vào person,v1
+DontCare,,review,Vùng chưa gán nhãn theo KITTI: giữ tọa độ và đặt ignore=true; không đếm là đối tượng,v1
+Misc,,blocked,Lớp ngoài phạm vi 2 lớp đích; không chuyển,v1
+Tram,,blocked,Lớp ngoài phạm vi 2 lớp đích; không chuyển,v1

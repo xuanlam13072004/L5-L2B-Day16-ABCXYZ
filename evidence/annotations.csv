@@ -1,1 +1,370 @@
 annotation_id,sample_id,method,source_class,status,target_class,ignore,width,height,x1,y1,x2,y2,reason,case_tag
+img-01-01,img-01,baseline,Car,converted,vehicle,false,1242,375,0,201.91,381.56,374,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-01-01,img-01,proposed,Car,converted,vehicle,false,1242,375,0,201.91,381.56,374,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-01-01,img-01,expected,Car,converted,vehicle,false,1242,375,0,201.91,381.56,374,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-01-02,img-01,baseline,Car,converted,vehicle,false,1242,375,509.57,181.27,547.51,209.33,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-01-02,img-01,proposed,Car,converted,vehicle,false,1242,375,509.57,181.27,547.51,209.33,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-01-02,img-01,expected,Car,converted,vehicle,false,1242,375,509.57,181.27,547.51,209.33,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-01-03,img-01,baseline,Van,converted,vehicle,false,1242,375,568.39,157.37,615.92,188.79,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-01-03,img-01,proposed,Van,converted,vehicle,false,1242,375,568.39,157.37,615.92,188.79,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-01-03,img-01,expected,Van,converted,vehicle,false,1242,375,568.39,157.37,615.92,188.79,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-01-04,img-01,baseline,Car,converted,vehicle,false,1242,375,364.62,180.67,475.89,221.2,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-01-04,img-01,proposed,Car,converted,vehicle,false,1242,375,364.62,180.67,475.89,221.2,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-01-04,img-01,expected,Car,converted,vehicle,false,1242,375,364.62,180.67,475.89,221.2,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-02-01,img-02,baseline,Van,converted,vehicle,false,1224,370,0,148.04,251.73,283.99,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-01,img-02,proposed,Van,converted,vehicle,false,1224,370,0,148.04,251.73,283.99,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-02-01,img-02,expected,Van,converted,vehicle,false,1224,370,0,148.04,251.73,283.99,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-02,img-02,baseline,Car,converted,vehicle,false,1224,370,878.21,187.77,1046.06,296.43,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-02,img-02,proposed,Car,converted,vehicle,false,1224,370,878.21,187.77,1046.06,296.43,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-02-02,img-02,expected,Car,converted,vehicle,false,1224,370,878.21,187.77,1046.06,296.43,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-03,img-02,baseline,Car,converted,vehicle,false,1224,370,850.53,178.02,960.06,250.62,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-03,img-02,proposed,Car,converted,vehicle,false,1224,370,850.53,178.02,960.06,250.62,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-02-03,img-02,expected,Car,converted,vehicle,false,1224,370,850.53,178.02,960.06,250.62,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-04,img-02,baseline,Car,converted,vehicle,false,1224,370,554.79,169.57,604.09,200.54,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-04,img-02,proposed,Car,converted,vehicle,false,1224,370,554.79,169.57,604.09,200.54,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-02-04,img-02,expected,Car,converted,vehicle,false,1224,370,554.79,169.57,604.09,200.54,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-05,img-02,baseline,Car,converted,vehicle,false,1224,370,814.28,175.57,857.46,215.94,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-05,img-02,proposed,Car,converted,vehicle,false,1224,370,814.28,175.57,857.46,215.94,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-02-05,img-02,expected,Car,converted,vehicle,false,1224,370,814.28,175.57,857.46,215.94,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-06,img-02,baseline,DontCare,converted,DontCare,false,1224,370,794.78,172.39,815.45,200.71,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-06,img-02,proposed,DontCare,review,,true,1224,370,794.78,172.39,815.45,200.71,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-02-06,img-02,expected,DontCare,review,,true,1224,370,794.78,172.39,815.45,200.71,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-07,img-02,baseline,DontCare,converted,DontCare,false,1224,370,684.99,171.65,706.6,190.18,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-07,img-02,proposed,DontCare,review,,true,1224,370,684.99,171.65,706.6,190.18,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-02-07,img-02,expected,DontCare,review,,true,1224,370,684.99,171.65,706.6,190.18,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-02-08,img-02,baseline,DontCare,converted,DontCare,false,1224,370,765.15,171.65,780.59,184.01,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-02-08,img-02,proposed,DontCare,review,,true,1224,370,765.15,171.65,780.59,184.01,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-02-08,img-02,expected,DontCare,review,,true,1224,370,765.15,171.65,780.59,184.01,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-03-01,img-03,baseline,Pedestrian,converted,person,false,1224,370,438.55,135.26,526.22,300.4,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",
+img-03-01,img-03,proposed,Pedestrian,converted,person,false,1224,370,438.55,135.26,526.22,300.4,"Doi ten lop, giu nguyen bbox hop le",
+img-03-01,img-03,expected,Pedestrian,converted,person,false,1224,370,438.55,135.26,526.22,300.4,Ket qua ky vong da chot truoc khi chay,
+img-04-01,img-04,baseline,Car,converted,vehicle,false,1242,375,707.32,168.89,730.67,187.24,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-04-01,img-04,proposed,Car,converted,vehicle,false,1242,375,707.32,168.89,730.67,187.24,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-04-01,img-04,expected,Car,converted,vehicle,false,1242,375,707.32,168.89,730.67,187.24,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-04-02,img-04,baseline,Truck,converted,vehicle,false,1242,375,0,110.79,231.93,235.1,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-04-02,img-04,proposed,Truck,converted,vehicle,false,1242,375,0,110.79,231.93,235.1,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-04-02,img-04,expected,Truck,converted,vehicle,false,1242,375,0,110.79,231.93,235.1,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-04-03,img-04,baseline,DontCare,converted,DontCare,false,1242,375,691.98,152.72,711.68,162.72,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-04-03,img-04,proposed,DontCare,review,,true,1242,375,691.98,152.72,711.68,162.72,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-04-03,img-04,expected,DontCare,review,,true,1242,375,691.98,152.72,711.68,162.72,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-04-04,img-04,baseline,DontCare,converted,DontCare,false,1242,375,373.72,150.13,405.71,172.42,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-04-04,img-04,proposed,DontCare,review,,true,1242,375,373.72,150.13,405.71,172.42,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-04-04,img-04,expected,DontCare,review,,true,1242,375,373.72,150.13,405.71,172.42,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-05-01,img-05,baseline,Car,converted,vehicle,false,1242,375,0,192.34,231.32,282.43,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-05-01,img-05,proposed,Car,converted,vehicle,false,1242,375,0,192.34,231.32,282.43,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-05-01,img-05,expected,Car,converted,vehicle,false,1242,375,0,192.34,231.32,282.43,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-05-02,img-05,baseline,DontCare,converted,DontCare,false,1242,375,589.13,183.77,600.42,191.83,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-05-02,img-05,proposed,DontCare,review,,true,1242,375,589.13,183.77,600.42,191.83,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-05-02,img-05,expected,DontCare,review,,true,1242,375,589.13,183.77,600.42,191.83,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-01,img-06,baseline,Car,converted,vehicle,false,1224,370,0,200.95,303.6,369,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-01,img-06,proposed,Car,converted,vehicle,false,1224,370,0,200.95,303.6,369,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-06-01,img-06,expected,Car,converted,vehicle,false,1224,370,0,200.95,303.6,369,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-02,img-06,baseline,Cyclist,converted,cyclist,false,1224,370,991.66,147.25,1029.57,217.09,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-02,img-06,proposed,Cyclist,converted,cyclist,false,1224,370,991.66,147.25,1029.57,217.09,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-06-02,img-06,expected,Cyclist,converted,cyclist,false,1224,370,991.66,147.25,1029.57,217.09,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-03,img-06,baseline,Car,converted,vehicle,false,1224,370,454.55,173.33,485.48,193.99,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-03,img-06,proposed,Car,converted,vehicle,false,1224,370,454.55,173.33,485.48,193.99,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-06-03,img-06,expected,Car,converted,vehicle,false,1224,370,454.55,173.33,485.48,193.99,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-04,img-06,baseline,DontCare,converted,DontCare,false,1224,370,539.14,168.56,565.55,184.13,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-04,img-06,proposed,DontCare,review,,true,1224,370,539.14,168.56,565.55,184.13,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-06-04,img-06,expected,DontCare,review,,true,1224,370,539.14,168.56,565.55,184.13,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-05,img-06,baseline,DontCare,converted,DontCare,false,1224,370,622.66,164.74,635.05,173.94,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-05,img-06,proposed,DontCare,review,,true,1224,370,622.66,164.74,635.05,173.94,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-06-05,img-06,expected,DontCare,review,,true,1224,370,622.66,164.74,635.05,173.94,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-06-06,img-06,baseline,DontCare,converted,DontCare,false,1224,370,878.93,148.16,907.89,193.7,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-06-06,img-06,proposed,DontCare,review,,true,1224,370,878.93,148.16,907.89,193.7,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-06-06,img-06,expected,DontCare,review,,true,1224,370,878.93,148.16,907.89,193.7,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-07-01,img-07,baseline,Car,converted,vehicle,false,1242,375,0,192.48,92.44,259.74,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-07-01,img-07,proposed,Car,converted,vehicle,false,1242,375,0,192.48,92.44,259.74,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-07-01,img-07,expected,Car,converted,vehicle,false,1242,375,0,192.48,92.44,259.74,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-07-02,img-07,baseline,Car,converted,vehicle,false,1242,375,249.23,187.11,332.41,228.93,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-07-02,img-07,proposed,Car,converted,vehicle,false,1242,375,249.23,187.11,332.41,228.93,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-07-02,img-07,expected,Car,converted,vehicle,false,1242,375,249.23,187.11,332.41,228.93,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-07-03,img-07,baseline,Tram,blocked,,false,1242,375,354.88,139.63,488.94,214.13,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-07-03,img-07,proposed,Tram,blocked,,true,1242,375,354.88,139.63,488.94,214.13,Ngoai pham vi 2 lop dich: blocked,vung_bo_qua
+img-07-03,img-07,expected,Tram,blocked,,true,1242,375,354.88,139.63,488.94,214.13,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-07-04,img-07,baseline,Cyclist,converted,cyclist,false,1242,375,748.54,165.96,768.89,209.48,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-07-04,img-07,proposed,Cyclist,converted,cyclist,false,1242,375,748.54,165.96,768.89,209.48,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-07-04,img-07,expected,Cyclist,converted,cyclist,false,1242,375,748.54,165.96,768.89,209.48,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-07-05,img-07,baseline,DontCare,converted,DontCare,false,1242,375,515.81,166.69,672.1,191.73,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-07-05,img-07,proposed,DontCare,review,,true,1242,375,515.81,166.69,672.1,191.73,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-07-05,img-07,expected,DontCare,review,,true,1242,375,515.81,166.69,672.1,191.73,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-01,img-08,baseline,Pedestrian,converted,person,false,1238,374,745.44,168.11,800.45,312.45,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-01,img-08,proposed,Pedestrian,converted,person,false,1238,374,745.44,168.11,800.45,312.45,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-01,img-08,expected,Pedestrian,converted,person,false,1238,374,745.44,168.11,800.45,312.45,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-02,img-08,baseline,Pedestrian,converted,person,false,1238,374,378.43,169.5,421.15,289.56,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-02,img-08,proposed,Pedestrian,converted,person,false,1238,374,378.43,169.5,421.15,289.56,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-02,img-08,expected,Pedestrian,converted,person,false,1238,374,378.43,169.5,421.15,289.56,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-03,img-08,baseline,Pedestrian,converted,person,false,1238,374,299.57,172.07,336.61,287.44,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-03,img-08,proposed,Pedestrian,converted,person,false,1238,374,299.57,172.07,336.61,287.44,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-03,img-08,expected,Pedestrian,converted,person,false,1238,374,299.57,172.07,336.61,287.44,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-04,img-08,baseline,Pedestrian,converted,person,false,1238,374,926.3,163.36,971.2,287.13,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-04,img-08,proposed,Pedestrian,converted,person,false,1238,374,926.3,163.36,971.2,287.13,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-04,img-08,expected,Pedestrian,converted,person,false,1238,374,926.3,163.36,971.2,287.13,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-05,img-08,baseline,Pedestrian,converted,person,false,1238,374,868.32,162.09,921.35,283.63,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-05,img-08,proposed,Pedestrian,converted,person,false,1238,374,868.32,162.09,921.35,283.63,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-05,img-08,expected,Pedestrian,converted,person,false,1238,374,868.32,162.09,921.35,283.63,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-06,img-08,baseline,Pedestrian,converted,person,false,1238,374,651.34,167.77,678.87,242.39,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-06,img-08,proposed,Pedestrian,converted,person,false,1238,374,651.34,167.77,678.87,242.39,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-06,img-08,expected,Pedestrian,converted,person,false,1238,374,651.34,167.77,678.87,242.39,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-07,img-08,baseline,Pedestrian,converted,person,false,1238,374,749.26,175.87,807.14,302.09,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-07,img-08,proposed,Pedestrian,converted,person,false,1238,374,749.26,175.87,807.14,302.09,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-07,img-08,expected,Pedestrian,converted,person,false,1238,374,749.26,175.87,807.14,302.09,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-08,img-08,baseline,Pedestrian,converted,person,false,1238,374,715.25,177.02,751.8,286.24,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-08,img-08,proposed,Pedestrian,converted,person,false,1238,374,715.25,177.02,751.8,286.24,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-08,img-08,expected,Pedestrian,converted,person,false,1238,374,715.25,177.02,751.8,286.24,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-09,img-08,baseline,Pedestrian,converted,person,false,1238,374,694,176.56,730.25,274.14,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-09,img-08,proposed,Pedestrian,converted,person,false,1238,374,694,176.56,730.25,274.14,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-09,img-08,expected,Pedestrian,converted,person,false,1238,374,694,176.56,730.25,274.14,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-10,img-08,baseline,Pedestrian,converted,person,false,1238,374,764.02,166.48,817.68,262.28,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-10,img-08,proposed,Pedestrian,converted,person,false,1238,374,764.02,166.48,817.68,262.28,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-10,img-08,expected,Pedestrian,converted,person,false,1238,374,764.02,166.48,817.68,262.28,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-11,img-08,baseline,Pedestrian,converted,person,false,1238,374,792.34,165.24,821.68,243.81,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-11,img-08,proposed,Pedestrian,converted,person,false,1238,374,792.34,165.24,821.68,243.81,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-11,img-08,expected,Pedestrian,converted,person,false,1238,374,792.34,165.24,821.68,243.81,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-12,img-08,baseline,Car,converted,vehicle,false,1238,374,548.63,178.75,597.32,216.26,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-12,img-08,proposed,Car,converted,vehicle,false,1238,374,548.63,178.75,597.32,216.26,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-08-12,img-08,expected,Car,converted,vehicle,false,1238,374,548.63,178.75,597.32,216.26,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-08-13,img-08,baseline,DontCare,converted,DontCare,false,1238,374,620.06,175.59,636.72,194.33,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-08-13,img-08,proposed,DontCare,review,,true,1238,374,620.06,175.59,636.72,194.33,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-08-13,img-08,expected,DontCare,review,,true,1238,374,620.06,175.59,636.72,194.33,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-09-01,img-09,baseline,Car,converted,vehicle,false,1242,375,363.31,180.35,475.8,261.1,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",normal
+img-09-01,img-09,proposed,Car,converted,vehicle,false,1242,375,363.31,180.35,475.8,261.1,"Doi ten lop, giu nguyen bbox hop le",normal
+img-09-01,img-09,expected,Car,converted,vehicle,false,1242,375,363.31,180.35,475.8,261.1,Ket qua ky vong da chot truoc khi chay,normal
+img-10-01,img-10,baseline,Car,converted,vehicle,false,1242,375,664.24,174.28,701.36,197.15,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-01,img-10,proposed,Car,converted,vehicle,false,1242,375,664.24,174.28,701.36,197.15,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-01,img-10,expected,Car,converted,vehicle,false,1242,375,664.24,174.28,701.36,197.15,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-02,img-10,baseline,Van,converted,vehicle,false,1242,375,725.97,160.22,757.75,191.66,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-02,img-10,proposed,Van,converted,vehicle,false,1242,375,725.97,160.22,757.75,191.66,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-02,img-10,expected,Van,converted,vehicle,false,1242,375,725.97,160.22,757.75,191.66,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-03,img-10,baseline,Car,converted,vehicle,false,1242,375,433.46,182.03,560.2,238.51,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-03,img-10,proposed,Car,converted,vehicle,false,1242,375,433.46,182.03,560.2,238.51,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-03,img-10,expected,Car,converted,vehicle,false,1242,375,433.46,182.03,560.2,238.51,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-04,img-10,baseline,Van,converted,vehicle,false,1242,375,324.9,159.3,436.93,224.01,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-04,img-10,proposed,Van,converted,vehicle,false,1242,375,324.9,159.3,436.93,224.01,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-04,img-10,expected,Van,converted,vehicle,false,1242,375,324.9,159.3,436.93,224.01,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-05,img-10,baseline,Car,converted,vehicle,false,1242,375,37.36,193.16,208.46,263.4,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-05,img-10,proposed,Car,converted,vehicle,false,1242,375,37.36,193.16,208.46,263.4,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-05,img-10,expected,Car,converted,vehicle,false,1242,375,37.36,193.16,208.46,263.4,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-06,img-10,baseline,Truck,converted,vehicle,false,1242,375,496.11,143.34,567.74,204.28,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-06,img-10,proposed,Truck,converted,vehicle,false,1242,375,496.11,143.34,567.74,204.28,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-06,img-10,expected,Truck,converted,vehicle,false,1242,375,496.11,143.34,567.74,204.28,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-07,img-10,baseline,Car,converted,vehicle,false,1242,375,692.34,171.74,715.12,190.72,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-07,img-10,proposed,Car,converted,vehicle,false,1242,375,692.34,171.74,715.12,190.72,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-10-07,img-10,expected,Car,converted,vehicle,false,1242,375,692.34,171.74,715.12,190.72,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-08,img-10,baseline,DontCare,converted,DontCare,false,1242,375,205.4,202.1,247.11,217.77,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-08,img-10,proposed,DontCare,review,,true,1242,375,205.4,202.1,247.11,217.77,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-10-08,img-10,expected,DontCare,review,,true,1242,375,205.4,202.1,247.11,217.77,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-09,img-10,baseline,DontCare,converted,DontCare,false,1242,375,249.15,193.77,312.73,212.56,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-09,img-10,proposed,DontCare,review,,true,1242,375,249.15,193.77,312.73,212.56,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-10-09,img-10,expected,DontCare,review,,true,1242,375,249.15,193.77,312.73,212.56,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-10,img-10,baseline,DontCare,converted,DontCare,false,1242,375,611.65,173.98,631.48,183.4,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-10,img-10,proposed,DontCare,review,,true,1242,375,611.65,173.98,631.48,183.4,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-10-10,img-10,expected,DontCare,review,,true,1242,375,611.65,173.98,631.48,183.4,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-10-11,img-10,baseline,DontCare,converted,DontCare,false,1242,375,784.56,156.27,1240,183.4,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-10-11,img-10,proposed,DontCare,review,,true,1242,375,784.56,156.27,1240,183.4,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-10-11,img-10,expected,DontCare,review,,true,1242,375,784.56,156.27,1240,183.4,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-01,img-11,baseline,Car,converted,vehicle,false,1242,375,0,185.45,40.8,241.07,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-01,img-11,proposed,Car,converted,vehicle,false,1242,375,0,185.45,40.8,241.07,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-11-01,img-11,expected,Car,converted,vehicle,false,1242,375,0,185.45,40.8,241.07,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-02,img-11,baseline,Car,converted,vehicle,false,1242,375,26.81,171.39,174.7,232.27,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-02,img-11,proposed,Car,converted,vehicle,false,1242,375,26.81,171.39,174.7,232.27,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-11-02,img-11,expected,Car,converted,vehicle,false,1242,375,26.81,171.39,174.7,232.27,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-03,img-11,baseline,Car,converted,vehicle,false,1242,375,161.03,181.62,254.73,222.65,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-03,img-11,proposed,Car,converted,vehicle,false,1242,375,161.03,181.62,254.73,222.65,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-11-03,img-11,expected,Car,converted,vehicle,false,1242,375,161.03,181.62,254.73,222.65,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-04,img-11,baseline,Misc,blocked,,false,1242,375,277.8,168.02,338.29,212.74,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-04,img-11,proposed,Misc,blocked,,true,1242,375,277.8,168.02,338.29,212.74,Ngoai pham vi 2 lop dich: blocked,vung_bo_qua
+img-11-04,img-11,expected,Misc,blocked,,true,1242,375,277.8,168.02,338.29,212.74,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-05,img-11,baseline,DontCare,converted,DontCare,false,1242,375,712.69,168.77,749.19,181.31,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-05,img-11,proposed,DontCare,review,,true,1242,375,712.69,168.77,749.19,181.31,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-11-05,img-11,expected,DontCare,review,,true,1242,375,712.69,168.77,749.19,181.31,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-11-06,img-11,baseline,DontCare,converted,DontCare,false,1242,375,657.48,171.9,675.23,183.4,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-11-06,img-11,proposed,DontCare,review,,true,1242,375,657.48,171.9,675.23,183.4,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-11-06,img-11,expected,DontCare,review,,true,1242,375,657.48,171.9,675.23,183.4,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-01,img-12,baseline,Car,converted,vehicle,false,1242,375,592.75,174,616.37,187.88,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-01,img-12,proposed,Car,converted,vehicle,true,1242,375,592.75,174,616.37,187.88,Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-12-01,img-12,expected,Car,converted,vehicle,true,1242,375,592.75,174,616.37,187.88,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-02,img-12,baseline,Car,converted,vehicle,false,1242,375,718.26,172.28,737.48,188.16,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-02,img-12,proposed,Car,converted,vehicle,false,1242,375,718.26,172.28,737.48,188.16,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-12-02,img-12,expected,Car,converted,vehicle,false,1242,375,718.26,172.28,737.48,188.16,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-03,img-12,baseline,DontCare,converted,DontCare,false,1242,375,480.4,172.94,510.65,187.56,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-03,img-12,proposed,DontCare,review,,true,1242,375,480.4,172.94,510.65,187.56,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-12-03,img-12,expected,DontCare,review,,true,1242,375,480.4,172.94,510.65,187.56,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-04,img-12,baseline,DontCare,converted,DontCare,false,1242,375,672.06,168.77,710.64,181.31,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-04,img-12,proposed,DontCare,review,,true,1242,375,672.06,168.77,710.64,181.31,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-12-04,img-12,expected,DontCare,review,,true,1242,375,672.06,168.77,710.64,181.31,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-05,img-12,baseline,DontCare,converted,DontCare,false,1242,375,828.31,162.52,913.77,181.31,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-05,img-12,proposed,DontCare,review,,true,1242,375,828.31,162.52,913.77,181.31,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-12-05,img-12,expected,DontCare,review,,true,1242,375,828.31,162.52,913.77,181.31,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-12-06,img-12,baseline,DontCare,converted,DontCare,false,1242,375,739.77,166.69,755.44,182.36,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-12-06,img-12,proposed,DontCare,review,,true,1242,375,739.77,166.69,755.44,182.36,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-12-06,img-12,expected,DontCare,review,,true,1242,375,739.77,166.69,755.44,182.36,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-01,img-13,baseline,Car,converted,vehicle,false,1242,375,570.3,177.47,620.5,226.07,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-01,img-13,proposed,Car,converted,vehicle,false,1242,375,570.3,177.47,620.5,226.07,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-13-01,img-13,expected,Car,converted,vehicle,false,1242,375,570.3,177.47,620.5,226.07,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-02,img-13,baseline,Car,converted,vehicle,false,1242,375,0,216.53,145.64,374,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-02,img-13,proposed,Car,converted,vehicle,false,1242,375,0,216.53,145.64,374,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-13-02,img-13,expected,Car,converted,vehicle,false,1242,375,0,216.53,145.64,374,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-03,img-13,baseline,Van,converted,vehicle,false,1242,375,788.14,169.56,820.57,188.81,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-03,img-13,proposed,Van,converted,vehicle,false,1242,375,788.14,169.56,820.57,188.81,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-13-03,img-13,expected,Van,converted,vehicle,false,1242,375,788.14,169.56,820.57,188.81,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-04,img-13,baseline,Van,converted,vehicle,false,1242,375,819.39,164.33,866.01,190.14,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-04,img-13,proposed,Van,converted,vehicle,false,1242,375,819.39,164.33,866.01,190.14,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-13-04,img-13,expected,Van,converted,vehicle,false,1242,375,819.39,164.33,866.01,190.14,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-05,img-13,baseline,Truck,converted,vehicle,false,1242,375,861.44,155.03,931.76,192.8,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-05,img-13,proposed,Truck,converted,vehicle,false,1242,375,861.44,155.03,931.76,192.8,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-13-05,img-13,expected,Truck,converted,vehicle,false,1242,375,861.44,155.03,931.76,192.8,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-06,img-13,baseline,DontCare,converted,DontCare,false,1242,375,0,230.34,85.03,373,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-06,img-13,proposed,DontCare,review,,true,1242,375,0,230.34,85.03,373,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-13-06,img-13,expected,DontCare,review,,true,1242,375,0,230.34,85.03,373,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-13-07,img-13,baseline,DontCare,converted,DontCare,false,1242,375,696.51,167.59,721.38,183.41,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-13-07,img-13,proposed,DontCare,review,,true,1242,375,696.51,167.59,721.38,183.41,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-13-07,img-13,expected,DontCare,review,,true,1242,375,696.51,167.59,721.38,183.41,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-01,img-14,baseline,Car,converted,vehicle,false,1224,370,1095.15,184.58,1223,235.91,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-01,img-14,proposed,Car,converted,vehicle,false,1224,370,1095.15,184.58,1223,235.91,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-01,img-14,expected,Car,converted,vehicle,false,1224,370,1095.15,184.58,1223,235.91,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-02,img-14,baseline,Car,converted,vehicle,false,1224,370,1032.26,183.86,1157.24,232.63,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-02,img-14,proposed,Car,converted,vehicle,false,1224,370,1032.26,183.86,1157.24,232.63,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-02,img-14,expected,Car,converted,vehicle,false,1224,370,1032.26,183.86,1157.24,232.63,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-03,img-14,baseline,Car,converted,vehicle,false,1224,370,952.77,181.81,1068.7,234.35,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-03,img-14,proposed,Car,converted,vehicle,false,1224,370,952.77,181.81,1068.7,234.35,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-03,img-14,expected,Car,converted,vehicle,false,1224,370,952.77,181.81,1068.7,234.35,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-04,img-14,baseline,Car,converted,vehicle,false,1224,370,602.53,172.53,636.67,202.85,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-04,img-14,proposed,Car,converted,vehicle,false,1224,370,602.53,172.53,636.67,202.85,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-04,img-14,expected,Car,converted,vehicle,false,1224,370,602.53,172.53,636.67,202.85,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-05,img-14,baseline,Pedestrian,converted,person,false,1224,370,1204.54,154.6,1223,369,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-05,img-14,proposed,Pedestrian,converted,person,false,1224,370,1204.54,154.6,1223,369,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-05,img-14,expected,Pedestrian,converted,person,false,1224,370,1204.54,154.6,1223,369,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-06,img-14,baseline,Pedestrian,converted,person,false,1224,370,190.87,151.84,207.87,198.89,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-06,img-14,proposed,Pedestrian,converted,person,false,1224,370,190.87,151.84,207.87,198.89,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-06,img-14,expected,Pedestrian,converted,person,false,1224,370,190.87,151.84,207.87,198.89,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-07,img-14,baseline,Pedestrian,converted,person,false,1224,370,302.62,158.04,320.62,209.47,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-07,img-14,proposed,Pedestrian,converted,person,false,1224,370,302.62,158.04,320.62,209.47,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-07,img-14,expected,Pedestrian,converted,person,false,1224,370,302.62,158.04,320.62,209.47,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-08,img-14,baseline,Cyclist,converted,cyclist,false,1224,370,514.47,160.18,539.6,208.88,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-08,img-14,proposed,Cyclist,converted,cyclist,false,1224,370,514.47,160.18,539.6,208.88,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-08,img-14,expected,Cyclist,converted,cyclist,false,1224,370,514.47,160.18,539.6,208.88,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-09,img-14,baseline,Pedestrian,converted,person,false,1224,370,260.39,154.03,278.05,197.06,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-09,img-14,proposed,Pedestrian,converted,person,false,1224,370,260.39,154.03,278.05,197.06,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-09,img-14,expected,Pedestrian,converted,person,false,1224,370,260.39,154.03,278.05,197.06,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-10,img-14,baseline,Pedestrian,converted,person,false,1224,370,333.33,157.92,370.33,248.88,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-10,img-14,proposed,Pedestrian,converted,person,false,1224,370,333.33,157.92,370.33,248.88,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-10,img-14,expected,Pedestrian,converted,person,false,1224,370,333.33,157.92,370.33,248.88,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-11,img-14,baseline,Pedestrian,converted,person,false,1224,370,355.04,157.77,411.4,244.98,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-11,img-14,proposed,Pedestrian,converted,person,false,1224,370,355.04,157.77,411.4,244.98,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-11,img-14,expected,Pedestrian,converted,person,false,1224,370,355.04,157.77,411.4,244.98,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-12,img-14,baseline,Pedestrian,converted,person,false,1224,370,396.45,157.93,444.78,252.15,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-12,img-14,proposed,Pedestrian,converted,person,false,1224,370,396.45,157.93,444.78,252.15,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-12,img-14,expected,Pedestrian,converted,person,false,1224,370,396.45,157.93,444.78,252.15,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-13,img-14,baseline,Pedestrian,converted,person,false,1224,370,521,155.77,569.67,280.04,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-13,img-14,proposed,Pedestrian,converted,person,false,1224,370,521,155.77,569.67,280.04,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-13,img-14,expected,Pedestrian,converted,person,false,1224,370,521,155.77,569.67,280.04,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-14,img-14,baseline,Pedestrian,converted,person,false,1224,370,566.14,158.45,622.8,268.13,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-14,img-14,proposed,Pedestrian,converted,person,false,1224,370,566.14,158.45,622.8,268.13,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-14,img-14,expected,Pedestrian,converted,person,false,1224,370,566.14,158.45,622.8,268.13,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-15,img-14,baseline,Pedestrian,converted,person,false,1224,370,372.9,160.61,412.9,275.49,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-15,img-14,proposed,Pedestrian,converted,person,false,1224,370,372.9,160.61,412.9,275.49,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-15,img-14,expected,Pedestrian,converted,person,false,1224,370,372.9,160.61,412.9,275.49,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-16,img-14,baseline,Pedestrian,converted,person,false,1224,370,418.02,158.22,461.69,268.39,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-16,img-14,proposed,Pedestrian,converted,person,false,1224,370,418.02,158.22,461.69,268.39,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-16,img-14,expected,Pedestrian,converted,person,false,1224,370,418.02,158.22,461.69,268.39,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-17,img-14,baseline,Pedestrian,converted,person,false,1224,370,452.6,163.09,500.93,260.31,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-17,img-14,proposed,Pedestrian,converted,person,false,1224,370,452.6,163.09,500.93,260.31,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-17,img-14,expected,Pedestrian,converted,person,false,1224,370,452.6,163.09,500.93,260.31,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-18,img-14,baseline,Pedestrian,converted,person,false,1224,370,333.28,158.3,373.94,256.56,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-18,img-14,proposed,Pedestrian,converted,person,false,1224,370,333.28,158.3,373.94,256.56,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-14-18,img-14,expected,Pedestrian,converted,person,false,1224,370,333.28,158.3,373.94,256.56,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-14-19,img-14,baseline,DontCare,converted,DontCare,false,1224,370,211.47,166.65,231.51,197.53,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-14-19,img-14,proposed,DontCare,review,,true,1224,370,211.47,166.65,231.51,197.53,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-14-19,img-14,expected,DontCare,review,,true,1224,370,211.47,166.65,231.51,197.53,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-15-01,img-15,baseline,Car,converted,vehicle,false,1241,376,555.46,179.09,610.5,229.28,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-01,img-15,proposed,Car,converted,vehicle,false,1241,376,555.46,179.09,610.5,229.28,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-01,img-15,expected,Car,converted,vehicle,false,1241,376,555.46,179.09,610.5,229.28,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-02,img-15,baseline,Car,converted,vehicle,false,1241,376,0,179.3,367,375,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-02,img-15,proposed,Car,converted,vehicle,false,1241,376,0,179.3,367,375,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-02,img-15,expected,Car,converted,vehicle,false,1241,376,0,179.3,367,375,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-03,img-15,baseline,Car,converted,vehicle,false,1241,376,225.86,177.9,358.12,251.79,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-03,img-15,proposed,Car,converted,vehicle,false,1241,376,225.86,177.9,358.12,251.79,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-03,img-15,expected,Car,converted,vehicle,false,1241,376,225.86,177.9,358.12,251.79,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-04,img-15,baseline,Car,converted,vehicle,false,1241,376,440.99,178.69,528.4,245.15,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-04,img-15,proposed,Car,converted,vehicle,false,1241,376,440.99,178.69,528.4,245.15,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-04,img-15,expected,Car,converted,vehicle,false,1241,376,440.99,178.69,528.4,245.15,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-05,img-15,baseline,Car,converted,vehicle,false,1241,376,378.03,182.72,439.74,219.9,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-05,img-15,proposed,Car,converted,vehicle,false,1241,376,378.03,182.72,439.74,219.9,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-05,img-15,expected,Car,converted,vehicle,false,1241,376,378.03,182.72,439.74,219.9,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-06,img-15,baseline,Car,converted,vehicle,false,1241,376,201.45,184.33,299.06,229.22,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-06,img-15,proposed,Car,converted,vehicle,false,1241,376,201.45,184.33,299.06,229.22,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-06,img-15,expected,Car,converted,vehicle,false,1241,376,201.45,184.33,299.06,229.22,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-07,img-15,baseline,Car,converted,vehicle,false,1241,376,493.91,181.99,539.9,216.19,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-07,img-15,proposed,Car,converted,vehicle,false,1241,376,493.91,181.99,539.9,216.19,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-07,img-15,expected,Car,converted,vehicle,false,1241,376,493.91,181.99,539.9,216.19,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-08,img-15,baseline,Car,converted,vehicle,false,1241,376,523.19,181.92,554.37,204.79,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-08,img-15,proposed,Car,converted,vehicle,false,1241,376,523.19,181.92,554.37,204.79,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-08,img-15,expected,Car,converted,vehicle,false,1241,376,523.19,181.92,554.37,204.79,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-09,img-15,baseline,Van,converted,vehicle,false,1241,376,541.96,167.94,562.8,194.21,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-09,img-15,proposed,Van,converted,vehicle,false,1241,376,541.96,167.94,562.8,194.21,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-09,img-15,expected,Van,converted,vehicle,false,1241,376,541.96,167.94,562.8,194.21,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-10,img-15,baseline,Car,converted,vehicle,false,1241,376,343.6,181.25,396.43,211.02,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-10,img-15,proposed,Car,converted,vehicle,false,1241,376,343.6,181.25,396.43,211.02,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-10,img-15,expected,Car,converted,vehicle,false,1241,376,343.6,181.25,396.43,211.02,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-15-11,img-15,baseline,Car,converted,vehicle,false,1241,376,0,189.73,117.94,268.03,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-15-11,img-15,proposed,Car,converted,vehicle,false,1241,376,0,189.73,117.94,268.03,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-15-11,img-15,expected,Car,converted,vehicle,false,1241,376,0,189.73,117.94,268.03,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-16-01,img-16,baseline,Pedestrian,converted,person,false,1224,370,893.08,140.1,971.86,296.7,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-16-01,img-16,proposed,Pedestrian,converted,person,false,1224,370,893.08,140.1,971.86,296.7,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-16-01,img-16,expected,Pedestrian,converted,person,false,1224,370,893.08,140.1,971.86,296.7,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-16-02,img-16,baseline,Pedestrian,converted,person,false,1224,370,0,154.98,64.2,357.34,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-16-02,img-16,proposed,Pedestrian,converted,person,false,1224,370,0,154.98,64.2,357.34,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-16-02,img-16,expected,Pedestrian,converted,person,false,1224,370,0,154.98,64.2,357.34,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-16-03,img-16,baseline,DontCare,converted,DontCare,false,1224,370,0,162.19,56.38,352.44,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-16-03,img-16,proposed,DontCare,review,,true,1224,370,0,162.19,56.38,352.44,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-16-03,img-16,expected,DontCare,review,,true,1224,370,0,162.19,56.38,352.44,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-17-01,img-17,baseline,Car,converted,vehicle,false,1242,375,582.19,170.67,618.01,204.75,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-01,img-17,proposed,Car,converted,vehicle,false,1242,375,582.19,170.67,618.01,204.75,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-01,img-17,expected,Car,converted,vehicle,false,1242,375,582.19,170.67,618.01,204.75,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-02,img-17,baseline,Car,converted,vehicle,false,1242,375,596.79,165.06,626.58,196.12,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-02,img-17,proposed,Car,converted,vehicle,false,1242,375,596.79,165.06,626.58,196.12,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-02,img-17,expected,Car,converted,vehicle,false,1242,375,596.79,165.06,626.58,196.12,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-03,img-17,baseline,Car,converted,vehicle,false,1242,375,822.23,180.98,1241,374,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-03,img-17,proposed,Car,converted,vehicle,false,1242,375,822.23,180.98,1241,374,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-03,img-17,expected,Car,converted,vehicle,false,1242,375,822.23,180.98,1241,374,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-04,img-17,baseline,Car,converted,vehicle,false,1242,375,727.09,171.5,890.13,304.24,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-04,img-17,proposed,Car,converted,vehicle,false,1242,375,727.09,171.5,890.13,304.24,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-04,img-17,expected,Car,converted,vehicle,false,1242,375,727.09,171.5,890.13,304.24,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-05,img-17,baseline,Car,converted,vehicle,false,1242,375,708.59,168.99,814.5,253.27,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-05,img-17,proposed,Car,converted,vehicle,false,1242,375,708.59,168.99,814.5,253.27,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-05,img-17,expected,Car,converted,vehicle,false,1242,375,708.59,168.99,814.5,253.27,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-06,img-17,baseline,Car,converted,vehicle,false,1242,375,658.22,164.22,711.5,212.42,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-06,img-17,proposed,Car,converted,vehicle,false,1242,375,658.22,164.22,711.5,212.42,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-06,img-17,expected,Car,converted,vehicle,false,1242,375,658.22,164.22,711.5,212.42,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-07,img-17,baseline,Car,converted,vehicle,false,1242,375,0,189.21,251.43,303.15,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-07,img-17,proposed,Car,converted,vehicle,false,1242,375,0,189.21,251.43,303.15,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-07,img-17,expected,Car,converted,vehicle,false,1242,375,0,189.21,251.43,303.15,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-08,img-17,baseline,Car,converted,vehicle,false,1242,375,257.04,181.46,376.13,243.67,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-08,img-17,proposed,Car,converted,vehicle,false,1242,375,257.04,181.46,376.13,243.67,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-08,img-17,expected,Car,converted,vehicle,false,1242,375,257.04,181.46,376.13,243.67,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-17-09,img-17,baseline,Car,converted,vehicle,false,1242,375,637.51,167.98,661.53,190.65,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",box_sat_mep
+img-17-09,img-17,proposed,Car,converted,vehicle,false,1242,375,637.51,167.98,661.53,190.65,"Doi ten lop, giu nguyen bbox hop le",box_sat_mep
+img-17-09,img-17,expected,Car,converted,vehicle,false,1242,375,637.51,167.98,661.53,190.65,Ket qua ky vong da chot truoc khi chay,box_sat_mep
+img-18-01,img-18,baseline,Car,converted,vehicle,false,1242,375,422.52,177.85,481.37,207.03,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-01,img-18,proposed,Car,converted,vehicle,false,1242,375,422.52,177.85,481.37,207.03,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-18-01,img-18,expected,Car,converted,vehicle,false,1242,375,422.52,177.85,481.37,207.03,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-02,img-18,baseline,Car,converted,vehicle,false,1242,375,708.62,174.79,736.19,198.98,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-02,img-18,proposed,Car,converted,vehicle,false,1242,375,708.62,174.79,736.19,198.98,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-18-02,img-18,expected,Car,converted,vehicle,false,1242,375,708.62,174.79,736.19,198.98,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-03,img-18,baseline,Pedestrian,converted,person,false,1242,375,589.96,173.11,596.33,193.3,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-03,img-18,proposed,Pedestrian,converted,person,true,1242,375,589.96,173.11,596.33,193.3,Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-18-03,img-18,expected,Pedestrian,converted,person,true,1242,375,589.96,173.11,596.33,193.3,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-04,img-18,baseline,Car,converted,vehicle,false,1242,375,886.71,166.46,931.23,182.83,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-04,img-18,proposed,Car,converted,vehicle,false,1242,375,886.71,166.46,931.23,182.83,"Doi ten lop, giu nguyen bbox hop le",vung_bo_qua
+img-18-04,img-18,expected,Car,converted,vehicle,false,1242,375,886.71,166.46,931.23,182.83,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-05,img-18,baseline,DontCare,converted,DontCare,false,1242,375,353.18,177.3,398.75,191.83,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-05,img-18,proposed,DontCare,review,,true,1242,375,353.18,177.3,398.75,191.83,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-18-05,img-18,expected,DontCare,review,,true,1242,375,353.18,177.3,398.75,191.83,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-06,img-18,baseline,DontCare,converted,DontCare,false,1242,375,767.5,172.45,783.97,190.86,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-06,img-18,proposed,DontCare,review,,true,1242,375,767.5,172.45,783.97,190.86,Vung bo qua KITTI: dat ignore=true,vung_bo_qua
+img-18-06,img-18,expected,DontCare,review,,true,1242,375,767.5,172.45,783.97,190.86,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
+img-18-07,img-18,baseline,DontCare,converted,DontCare,false,1242,375,628.75,172.45,709.26,184.06,"Baseline: chi doi ten lop, giu nguyen box va khong xu ly vung bo qua",vung_bo_qua
+img-18-07,img-18,proposed,DontCare,review,,true,1242,375,628.75,172.45,709.26,184.06,Vung bo qua KITTI: dat ignore=true; Box nho hon 15px: dat ignore=true,vung_bo_qua
+img-18-07,img-18,expected,DontCare,review,,true,1242,375,628.75,172.45,709.26,184.06,Ket qua ky vong da chot truoc khi chay,vung_bo_qua
