@@ -146,10 +146,10 @@ Các con số trên được tạo tự động trong `evidence/stats.json`. Bas
 
 | Thành viên | Phần việc | Nội dung cụ thể |
 | --- | --- | --- |
-| xuanlam13072004 | Quản lý dữ liệu & Bản quyền | Tải bộ KITTI 2D, xác minh giấy phép CC BY-NC-SA 3.0, đối chiếu checksum `data_manifest.csv`. |
-| binhybc0-alt | Thiết kế quy tắc & Pipeline | Xây dựng `evidence/mapping.csv`, viết và chạy `scripts/run_pipeline.py` xử lý ca biên và xuất `annotations.csv`. |
-| minhdzvkl203@gmail.com | Kiểm thử & Trực quan hóa | Kiểm tra chéo 123 mẫu đối chứng, rà soát 17 ảnh trong `outputs/visualizations/` và xác nhận đạt 100% ca biên. |
-| v1nhleee | Tổng hợp báo cáo & Nghiệm thu | Rà soát chuẩn UTF-8/JSON, hoàn thiện báo cáo 6 mục trong `README.md` và nghiệm thu repo. |
+| Nguyễn Xuân Lam | Quản lý dữ liệu & Bản quyền | Tải bộ KITTI 2D, xác minh giấy phép CC BY-NC-SA 3.0, đối chiếu checksum `data_manifest.csv`. |
+| Nguyễn Bình Anh | Thiết kế quy tắc & Pipeline | Xây dựng `evidence/mapping.csv`, viết và chạy `scripts/run_pipeline.py` xử lý ca biên và xuất `annotations.csv`. |
+| Nguyễn Tuấn Minh | Kiểm thử & Trực quan hóa | Kiểm tra chéo 123 mẫu đối chứng, rà soát 17 ảnh trong `outputs/visualizations/` và xác nhận đạt 100% ca biên. |
+| Lê Quang Vinh | Tổng hợp báo cáo & Nghiệm thu | Rà soát chuẩn UTF-8/JSON, hoàn thiện báo cáo 6 mục trong `README.md` và nghiệm thu repo. |
 
 **Đóng góp.** Nhóm `L5-L2B-ABCXYZ` thực hiện thống nhất theo bảng phân công trên, tất cả dùng chung kho 18 ảnh và cùng bộ quy tắc v1 trong `evidence/mapping.csv`.
 
