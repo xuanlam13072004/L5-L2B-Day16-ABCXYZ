@@ -25,9 +25,9 @@ chk("Untitled not tracked", not any("Untitled" in p for p in tracked))
 # 2. rights_checked_by
 manifest = list(csv.DictReader((ROOT / "data_manifest.csv").open(encoding="utf-8")))
 checkers = {r["rights_checked_by"] for r in manifest}
-chk("rights_checked_by all xuanlam13072004", checkers == {"xuanlam13072004"}, str(checkers))
+chk("rights_checked_by is rights owner", checkers == {"Nguyễn Xuân Lam"}, str(checkers))
 script = (ROOT / "scripts/run_pipeline.py").read_text(encoding="utf-8")
-chk("script CHECKED_BY updated", 'CHECKED_BY = "xuanlam13072004"' in script)
+chk("script CHECKED_BY updated", 'CHECKED_BY = "Nguyễn Xuân Lam"' in script)
 chk("no stale group string in script", "L5-L2B-Day16-ABCXYZ" not in script)
 
 # 3. submission.json
@@ -49,7 +49,7 @@ raw = (ROOT / "README.md").read_text(encoding="utf-8")
 headings = re.findall(r"^### (.+)$", raw, re.M)
 chk("6 report sections", len(headings) == 6, str(headings))
 sec6 = raw.split(headings[-1], 1)[1]
-for name in ["xuanlam13072004", "binhybc0-alt", "minhdzvkl203@gmail.com", "v1nhleee"]:
+for name in ["Nguyễn Xuân Lam", "Nguyễn Bình Anh", "Nguyễn Tuấn Minh", "Lê Quang Vinh"]:
     chk(f"sec6 names {name}", name in sec6)
 for role in ["Quản lý dữ liệu & Bản quyền", "Thiết kế quy tắc & Pipeline",
              "Kiểm thử & Trực quan hóa", "Tổng hợp báo cáo & Nghiệm thu"]:
@@ -59,7 +59,7 @@ for detail in ["CC BY-NC-SA 3.0", "checksum", "evidence/mapping.csv",
     chk(f"sec6 detail {detail}", detail in sec6)
 chk("no placeholder left", not re.search(r"\[(Nêu|Ghi|Mô tả)", raw))
 chk("README no BOM", (ROOT / "README.md").read_bytes()[:3] != b"\xef\xbb\xbf")
-chk("README rights_checked_by name", "xuanlam13072004" in raw)
+chk("README rights_checked_by name", "Nguyễn Xuân Lam" in raw)
 
 # 5. CSV integrity
 HEADERS = {

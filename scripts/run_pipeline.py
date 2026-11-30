@@ -27,7 +27,7 @@ SOURCE_NAME = "KITTI Vision Benchmark Suite (object detection 2D)"
 SOURCE_URL = "https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=2d"
 LICENSE_REF = "CC BY-NC-SA 3.0 (https://registry.opendata.aws/kitti/)"
 ACCESS_DATE = "2026-11-30"
-CHECKED_BY = "xuanlam13072004"
+CHECKED_BY = "Nguyễn Xuân Lam"
 SMALL_PX = 15
 MANIFEST_FIELDS = [
     "sample_id", "source_name", "source_url", "source_version", "source_item_id",
