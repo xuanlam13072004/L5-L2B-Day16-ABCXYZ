@@ -92,15 +92,13 @@ ann-02,img-01,expected,DontCare,review,,true,100,50,0,0,10,10,Giữ vùng bỏ q
 
 Điền nội dung thật dưới từng mục sau.
 
-### Vấn đề và nghiên cứu
+**Phạm vi.** Đề E yêu cầu chuyển nhãn từ nguồn ngoài sang quy tắc của bộ dữ liệu đích và kiểm tra cả ngữ nghĩa lẫn hình học khung bao. Bài này sử dụng 50 ảnh và 50 tệp nhãn KITTI object detection 2D trong `data/`, chọn 18 ảnh tiêu biểu (123 nhãn) để đối chứng giữa `baseline` và `proposed`. Quy tắc đích v1 chuyển các lớp phương tiện/người theo bảng ánh xạ (`vehicle`, `person`, giữ riêng `cyclist`), đưa `DontCare` sang `review` với `ignore=true`, đưa box có chiều rộng hoặc chiều cao nhỏ hơn 15 px sang `ignore=true`, và chặn (`blocked`) các lớp ngoài phạm vi (`Misc`, `Tram`).
 
-**Phạm vi.** Đề E yêu cầu chuyển nhãn của nguồn ngoài sang quy tắc đích và kiểm tra cả ngữ nghĩa lẫn hình học. Bài này dùng 50 ảnh và 50 tệp nhãn KITTI object detection 2D trong `data/`, trích 18 ảnh tiêu biểu để đối chứng. Kết quả kỳ vọng là 2 lớp đích chính `vehicle` và `person`; các lớp cùng họ được gộp có kiểm soát, vùng bỏ qua và box quá nhỏ chuyển sang `review`.
-
-**Giả thuyết.** Chỉ đổi tên lớp (baseline) sẽ sai ở các ca biên vì KITTI dùng `DontCare` cho vùng chưa gán nhãn, có những box rất nhỏ/chạm mép ảnh và có lớp ngoài phạm vi (`Misc`, `Tram`). Một quy tắc chuyển nhãn có kiểm tra hình học, clip tọa độ và cờ `ignore` sẽ khớp kỳ vọng tốt hơn mà không làm mất tọa độ gốc.
+**Giả thuyết.** Phương pháp `baseline` chỉ đổi tên lớp và giữ `ignore=false` sẽ sai ở vùng `DontCare`, các nhãn ngoài phạm vi và các box có kích thước nhỏ (dưới 15 px). Quy tắc `proposed` có kiểm tra hình học, kiểm soát cờ `ignore` và giữ nguyên tọa độ hợp lệ sẽ đạt tỷ lệ khớp `expected` cao hơn trên cả tập nhãn và các ca biên.
 
 **Tài liệu kỹ thuật đã đọc.** KITTI Object Development Kit (`resources/devkit_object/readme.txt`, bản lưu tại <https://github.com/bostondiditeam/kitti/blob/master/resources/devkit_object/readme.txt>) mô tả rõ 15 trường của mỗi dòng nhãn: loại đối tượng, `truncated`, `occluded`, `alpha`, bbox 4 số `left top right bottom` theo pixel 0-based, 3 kích thước 3D, 3 tọa độ và `rotation_y`. Tài liệu nêu `DontCare` là vùng không được gán nhãn và hệ đánh giá bỏ qua detection trong vùng này; đây là căn cứ để gán `ignore=true` thay vì tạo đối tượng giả. Trang benchmark chính thức <https://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=2d> và registry dữ liệu AWS <https://registry.opendata.aws/kitti/> được dùng để xác định nguồn và giấy phép.
 
-**Lý do chọn phương pháp.** Dữ liệu đã có sẵn tọa độ pixel nên không cần quy chiếu từ 3D hay calibration. Quy tắc v1 trong `evidence/mapping.csv` được chốt *trước* khi chạy script, sau đó script chỉ cơ khí hóa quy tắc; điều này tránh "chọn expected theo kết quả chạy". Baseline cố tình tối giản (đổi tên, giữ box, không ignore) để đo đúng phần lỗi do thiếu xử lý ngữ nghĩa/hình học.
+**Lý do chọn phương pháp.** Nhãn KITTI đã có sẵn tọa độ pixel theo chuẩn `xyxy` nên không cần quy chiếu từ không gian 3D. Bảng `evidence/mapping.csv` và các ca kỳ vọng được chốt trước khi chạy `scripts/run_pipeline.py` để tránh điều chỉnh `expected` theo kết quả chạy, đồng thời giữ `baseline` tối giản để đo đúng phần sai lệch do thiếu xử lý ngữ nghĩa và điều kiện `ignore`.
 
 ### Dữ liệu và quyền sử dụng
 
